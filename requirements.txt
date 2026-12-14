@@ -1,0 +1,84 @@
+# ============================================================
+# HartQuant Stock Prediction Model — Requirements
+# Python >= 3.11
+# ============================================================
+
+# ── Core Data ────────────────────────────────────────────────
+numpy>=1.26
+pandas>=2.2
+pyarrow>=15.0          # parquet read/write
+fastparquet>=2024.2    # alternative parquet engine
+
+# ── HartQuant Backend (data extraction) ─────────────────────
+requests>=2.32
+yfinance>=0.2.40           # fundamentals (quarterly financials, balance sheet, cash flow)
+python-dotenv>=1.0
+loguru>=0.7
+paramiko>=3.4          # OpenClaw SSH sync
+
+# ── Feature Engineering ──────────────────────────────────────
+pandas-ta>=0.3.14b     # technical indicators (RSI, MACD, BBands, ATR, etc.)
+ta-lib>=0.4.28         # C-based TA library (faster, needs brew/apt install first)
+scipy>=1.13            # stats, spearmanr for IC metric
+
+# ── Machine Learning Core ────────────────────────────────────
+torch>=2.3.0
+torchvision>=0.18      # needed by some torch dependencies
+
+# ── GNN ──────────────────────────────────────────────────────
+torch-geometric>=2.5.3
+
+
+# ── Temporal Fusion Transformer ──────────────────────────────
+#pytorch-forecasting>=1.1.1
+#pytorch-lightning>=2.3
+
+# ── Regime Detection ─────────────────────────────────────────
+hmmlearn>=0.3.2
+
+# ── Experiment Tracking ──────────────────────────────────────
+mlflow>=2.13
+wandb>=0.17            # alternative to mlflow — pick one or use both
+
+# ── Backtesting ──────────────────────────────────────────────
+vectorbt>=0.26.1
+# backtrader>=1.9.78    # uncomment if you prefer backtrader
+
+# ── Graph Utilities ──────────────────────────────────────────
+networkx>=3.3
+pyvis>=0.3.2           # graph visualization in browser
+
+# ── Contrastive Pre-training ─────────────────────────────────
+lightly>=1.5.1         # self-supervised / contrastive learning framework
+
+# ── NLP / Sentiment (news scoring upgrade) ───────────────────
+vaderSentiment>=3.3.2  # already a HartQuant dep — use properly here
+transformers>=4.41     # for FinBERT or other financial sentiment models
+torchaudio>=2.3.0     # pulled in by transformers on some platforms
+
+# ── Visualization ────────────────────────────────────────────
+matplotlib>=3.9
+seaborn>=0.13
+plotly>=5.22
+ipywidgets>=8.1        # interactive plots in jupyter
+
+# ── Notebook / Dev ───────────────────────────────────────────
+#jupyter>=1.0
+#jupyterlab>=4.2
+#ipykernel>=6.29
+
+# ── Utilities ────────────────────────────────────────────────
+tqdm>=4.66             # progress bars for bulk pulls
+joblib>=1.4            # parallel feature engineering
+scikit-learn>=1.5      # preprocessing, KFold, metrics
+statsmodels>=0.14      # ARIMA baseline, statistical tests
+
+# ── Data Validation ──────────────────────────────────────────
+great-expectations>=0.18   # validate feature pipelines
+pandera>=0.19              # lightweight schema validation for DataFrames
+
+# ── Linting / Testing ────────────────────────────────────────
+pytest>=8.2
+black>=24.4
+ruff>=0.4
+mypy>=1.10

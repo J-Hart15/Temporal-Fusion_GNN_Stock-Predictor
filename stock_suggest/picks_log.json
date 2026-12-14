@@ -1,0 +1,182 @@
+[
+  {
+    "week": "2026-06-02",
+    "picks": [
+      {
+        "ticker": "FRMI",
+        "verdict": null,
+        "pred_score": 2.6287,
+        "direction": "UP",
+        "entry": 6.61,
+        "stop": 5.97,
+        "target": 6.96,
+        "actual_5d_ret": null
+      },
+      {
+        "ticker": "CRCL",
+        "verdict": null,
+        "pred_score": 1.4697,
+        "direction": "UP",
+        "entry": 105.07,
+        "stop": 89.55,
+        "target": 119.4,
+        "actual_5d_ret": null
+      },
+      {
+        "ticker": "SMCI",
+        "verdict": null,
+        "pred_score": 1.2816,
+        "direction": "UP",
+        "entry": 46.93,
+        "stop": 44.78,
+        "target": 49.75,
+        "actual_5d_ret": null
+      },
+      {
+        "ticker": "ASTS",
+        "verdict": null,
+        "pred_score": 1.0623,
+        "direction": "UP",
+        "entry": 105.76,
+        "stop": 89.55,
+        "target": 119.4,
+        "actual_5d_ret": null
+      },
+      {
+        "ticker": "SRPT",
+        "verdict": null,
+        "pred_score": 0.9239,
+        "direction": "UP",
+        "entry": 17.63,
+        "stop": 17.41,
+        "target": 24.88,
+        "actual_5d_ret": null
+      },
+      {
+        "ticker": "MP",
+        "verdict": null,
+        "pred_score": 0.757,
+        "direction": "UP",
+        "entry": 69.36,
+        "stop": 59.7,
+        "target": 69.65,
+        "actual_5d_ret": null
+      },
+      {
+        "ticker": "BBWI",
+        "verdict": null,
+        "pred_score": 0.7271,
+        "direction": "UP",
+        "entry": 18.65,
+        "stop": 17.41,
+        "target": 19.9,
+        "actual_5d_ret": null
+      },
+      {
+        "ticker": "W",
+        "verdict": null,
+        "pred_score": 0.7242,
+        "direction": "UP",
+        "entry": 72.67,
+        "stop": 69.65,
+        "target": 74.62,
+        "actual_5d_ret": null
+      },
+      {
+        "ticker": "SAIL",
+        "verdict": null,
+        "pred_score": 0.6554,
+        "direction": "UP",
+        "entry": 19.27,
+        "stop": 17.41,
+        "target": 19.9,
+        "actual_5d_ret": null
+      },
+      {
+        "ticker": "BRBR",
+        "verdict": null,
+        "pred_score": 0.6343,
+        "direction": "UP",
+        "entry": 9.07,
+        "stop": 7.46,
+        "target": 9.95,
+        "actual_5d_ret": null
+      }
+    ]
+  },
+  {
+    "week": "2026-06-09",
+    "picks": [
+      {
+        "ticker": "GLIBA",
+        "verdict": null,
+        "pred_score": 0.2003,
+        "direction": "UP",
+        "entry": 22.09,
+        "stop": 21.69,
+        "target": 22.89,
+        "actual_5d_ret": null
+      },
+      {
+        "ticker": "GLIBK",
+        "verdict": null,
+        "pred_score": 0.1249,
+        "direction": "UP",
+        "entry": 22.08,
+        "stop": 21.69,
+        "target": 22.87,
+        "actual_5d_ret": null
+      },
+      {
+        "ticker": "INSM",
+        "verdict": null,
+        "pred_score": 0.1467,
+        "direction": "UP",
+        "entry": 106.14,
+        "stop": 104.48,
+        "target": 109.45,
+        "actual_5d_ret": null
+      },
+      {
+        "ticker": "FRPT",
+        "verdict": null,
+        "pred_score": 0.1156,
+        "direction": "UP",
+        "entry": 49.47,
+        "stop": 39.8,
+        "target": 54.72,
+        "actual_5d_ret": null
+      },
+      {
+        "ticker": "BLSH",
+        "verdict": null,
+        "pred_score": 0.0995,
+        "direction": "UP",
+        "entry": 32.15,
+        "stop": 31.59,
+        "target": 33.27,
+        "actual_5d_ret": null
+      },
+      {
+        "ticker": "QXO",
+        "verdict": null,
+        "pred_score": 0.0858,
+        "direction": "UP",
+        "entry": 16.78,
+        "stop": 16.51,
+        "target": 17.31,
+        "actual_5d_ret": null
+      },
+      {
+        "ticker": "GAP",
+        "verdict": null,
+        "pred_score": 0.1057,
+        "direction": "UP",
+        "entry": 20.98,
+        "stop": 20.4,
+        "target": 21.89,
+        "actual_5d_ret": null
+      }
+    ]
+  }
+]
